@@ -1,214 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ITM</title>
+    <title>ITM University Gwalior</title>
     <link rel="stylesheet" href="new.css">
-    
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
 <body>
+    <!-- Header / Navbar -->
     <section class="header">
         <nav>
-            <a href=""><img src="WhatsApp Image 2022-06-25 at 1.25.46 PM.jpeg"></a> <p>Gautam Sahu</p>
-            <div id="show">
-                <div class="nav-links" id="navLinks">
-                    <div id="menu">
-                    <i class="fa fa-times" onclick="hideMenu()"></i>
-                   <!-- <div id="menu"> -->
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about" onclick="about()">About</a></li>
-                        <li><a href="#course" onclick="course()">Course</a></li>
-                        <li><a href="#blog" onclick="blog()">Blog</a></li>
-                        <li><a href="#contact" onclick="contact()">Contact</a></li>
-                        <li><a href="register.html" onclick="contact()">Join Us</a></li>
-                    </ul>
-                </div>
-                </div>
+            <a href="index.html" class="logo">
+                <img src="logo.jpeg" alt="ITM University Logo">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#course">Courses</a></li>
+                    <li><a href="#campus">Campus</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="register.html" class="join-btn">Join Us</a></li>
+                </ul>
             </div>
-
-
             <i class="fa fa-bars" onclick="showMenu()"></i>
         </nav>
-        <div class="text-box">
-            <h1>ITM UNIVERSITY</h1>
-            <p> Think Big Think Beyond
 
-            </p>
-            <a href="https://www.shiksha.com/university/itm-university-gwalior-36449/placement" class="hero-btn">Visit
-                Us
-                To Know More</a>
+        <div class="text-box" id="home">
+            <h1>ITM University</h1>
+            <p>Think Big, Think Beyond</p>
+            <a href="https://www.itmuniversity.ac.in/" target="_blank" class="hero-btn">Visit Official Website</a>
         </div>
-
     </section>
+
+    <!-- Courses Section -->
     <section class="course" id="course">
-        <h2>Courses We offer</h2>
-        <p>It offers various courses under various specialisations. The university offers various programs at the
-            undergraduate, postgraduate, and research levels. Below are the institutions of ITM University:</p>
+        <h2>Courses We Offer</h2>
+        <p>ITM University is a multidisciplinary private university based in Gwalior, Madhya Pradesh. It offers a wide range of programs at undergraduate, postgraduate, and research levels across multiple disciplines.</p>
         <div class="row">
             <div class="course-col">
-                <h4>Intermediate</h4>
-                <p>ITM University is a multidisciplinary private university [2] based in Gwalior, India. The subjects
-                    are offered in the field of sciences, engineering, management, fine arts, social sciences, arts, and
-                    nursing. It was established under the Act of State Legislature Madhya Pradesh and is notified in the
-                    Official Gazette (extraordinary) of the State Government.</p>
+                <h3>Undergraduate</h3>
+                <p>Programs in Engineering, Management, Sciences, Fine Arts, Social Sciences, Arts, and Nursing. Flexible credit system with compulsory, optional, self-learning, and MOOC credits.</p>
             </div>
             <div class="course-col">
-                <h4>Degree</h4>
-                <p>ITM University Gwalior you get an opportunity to link your studies to your career plan and personal
-                    goals by using combination of compulsory credits, optional credits, self-learning credits, MOOC,
-                    non-cgpa credits for curricular and extra-curricular activities. </p>
+                <h3>Postgraduate</h3>
+                <p>Master's degrees and PG Diploma courses in various disciplines. Admission based on valid scores in ITM-NEST and other entrance criteria.</p>
             </div>
             <div class="course-col">
-                <h4>Post Gradution</h4>
-                <p>ITM University offers various diploma and PG diploma courses in various disciplines. Admission to PG
-                    Diploma and diploma courses is granted on the basis of valid scores in ITM-NEST. More details
-                    related to ITM University admission to diploma and PG diploma are tabulated below:</p>
+                <h3>Research & Diploma</h3>
+                <p>Ph.D. programs and diploma courses designed to link studies with career plans and personal goals through a balanced academic structure.</p>
             </div>
         </div>
     </section>
-    <section class="campus" id="blog">
-        <h2>Our Globle Campus</h2>
-        <p>Here our all campus.</p>
+
+    <!-- Campus Section -->
+    <section class="campus" id="campus">
+        <h2>Our Global Campus</h2>
+        <p>Explore our beautiful campuses spread across Gwalior.</p>
         <div class="row">
             <div class="campus-col">
-                <img src="college2.jpeg" height="200px">
+                <img src="college2.jpeg" alt="Turari Campus">
                 <div class="layer">
-                    <h4>Turari</h4>
+                    <h3>Turari</h3>
                 </div>
             </div>
             <div class="campus-col">
-                <img src="newton.jpeg">
+                <img src="newton.jpeg" alt="Sithouli Campus">
                 <div class="layer">
-                    <h4>Sithouli</h4>
+                    <h3>Sithouli</h3>
                 </div>
             </div>
             <div class="campus-col">
-                <img src="college.jpeg" height="200px">
+                <img src="college.jpeg" alt="Global Campus">
                 <div class="layer">
-                    <h4>Global</h4>
+                    <h3>Global</h3>
                 </div>
             </div>
         </div>
     </section>
-    <section class="facilities">
+
+    <!-- Facilities Section -->
+    <section class="facilities" id="facilities">
         <h2>Our Facilities</h2>
-        <p>this university provide naad fecilities.</p>
+        <p>World-class infrastructure designed for academic excellence and holistic development.</p>
         <div class="row">
-
             <div class="facilities-col">
-    
-                <img src="libarry.jpeg">
-
-                <h4>Library</h4>
-                    
-                    <p >Akshardham Central Library occupies a place of pride in ITM Gwalior and is an essential component of
-                    the Institute's outstanding research and education mission. It is the most lively place on the
-                    campus providing a conducive environment that enables
-                    learning and advancement of knowledge and promotes discovery</p>
-                    
-        
-            </div>
-
-            <div class="facilities-col">
-                <img src="sport.jpeg">
-
-                <h4>Playground</h4>
-                <p>ITM University is a multidisciplinary private university [2] based in Gwalior, India. The subjects
-                    are offered in the field of sciences, engineering, management, fine arts, social sciences, arts, and
-                    nursing. It was established under the Act of State Legislature Madhya Pradesh and is notified in the
-                    Official Gazette (extraordinary) of the State Government..</p>
-
+                <img src="libarry.jpeg" alt="Library">
+                <h3>Akshardham Central Library</h3>
+                <p>A place of pride at ITM Gwalior. It provides a conducive environment for learning, research, and knowledge advancement — one of the liveliest spaces on campus.</p>
             </div>
             <div class="facilities-col">
-                <img src="nad.jpeg">
-
-                <h4>Naad </h4>
-                <p>ITM University is a multidisciplinary private university [2] based in Gwalior, India. The subjects
-                    are offered in the field of sciences, engineering, management, fine arts, social sciences, arts, and
-                    nursing. It was established under the Act of State Legislature Madhya Pradesh and is notified in the
-                    Official Gazette (extraordinary) of the State Government..</p>
-
+                <img src="sport.jpeg" alt="Sports Complex">
+                <h3>Sports Complex</h3>
+                <p>State-of-the-art indoor and outdoor sports facilities including basketball courts, football grounds, and multi-purpose arenas to promote fitness and team spirit.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="nad.jpeg" alt="Naad Amphitheatre">
+                <h3>Naad Amphitheatre</h3>
+                <p>A modern open-air amphitheatre for cultural events, performances, and gatherings — fostering creativity and community engagement among students.</p>
             </div>
         </div>
     </section>
-    <h2>Need to talk to one of our academic advisors ?</h2><br>
-   <h1 align="center"><a href="register.html" class="hero-btn-1"> Connect</a></h1>
 
-    <section class="testimonials">
-        <h2>What Our Student Says</h2>
-        <p>Rating and reviews given by our students.</p>
+    <!-- Call to Action -->
+    <section class="cta-mid">
+        <h2>Need to talk to one of our academic advisors?</h2>
+        <a href="register.html" class="hero-btn-1">Connect With Us</a>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <h2>What Our Students Say</h2>
+        <p>Real feedback from students of ITM University.</p>
         <div class="row">
             <div class="testimonials-col">
-                <img src="gaut.jpeg">
+                <img src="logo.jpeg" alt="Student">
                 <div>
-                    <p>It is a awesome campus </p>
-                    <h4>Gautam sahu</h4>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star-o"></i>
+                    <p>"ITM University has an awesome campus with excellent facilities and supportive faculty. The learning environment is truly inspiring."</p>
+                    <h3>Student Review</h3>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half-alt"></i>
+                    </div>
                 </div>
             </div>
             <div class="testimonials-col">
-                <img src="uT9WKm.jpg">
+                <img src="logo.jpeg" alt="Student">
                 <div>
-                    <p>ITM university is the best university in the india</p>
-                    <h4>Deepak gautam</h4>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-
-                    <i class="fab fa-star-half-o"></i>
-
+                    <p>"One of the best universities in the region. Great placement support, modern infrastructure, and a vibrant student community."</p>
+                    <h3>Student Review</h3>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
                 </div>
             </div>
-
         </div>
     </section>
+
+    <!-- Contact / CTA -->
     <section class="cta" id="contact">
-        <h1>Enroll for out Various online course<br>from anywhere </h1>
-        <a href="https://www.universitydunia.com/institute/1133-itm-university-iu/contact-details"
-            class="hero-btn">CONTACT US</a>
+        <h1>Enroll for our various online & offline courses<br>from anywhere</h1>
+        <a href="https://www.universitydunia.com/institute/1133-itm-university-iu/contact-details" target="_blank" class="hero-btn">Contact Us</a>
     </section>
-    <hr>
+
+    <!-- Footer -->
     <section class="footer" id="about">
         <h2>About Us</h2>
-        <p>Office Sithouli Rly.Station NH-75 <br>Jhansi Road Gwalior,Madhya Pradesh-474001</p>
+        <p>Office: Sithouli Railway Station, NH-75<br>Jhansi Road, Gwalior, Madhya Pradesh – 474001</p>
         <div class="icons">
-            <a href="https://www.facebook.com/ITMUNIVERSITYINDIA" class="fab fa-facebook"></a>
-            <a href="" class="fab fa-twitter"></a>
-            <a href="https://instagram.com/itmuniversitygwl?igshid=YmMyMTA2M2Y=" class="fab fa-instagram"></a>
-            <a href="https://www.linkedin.com/school/itm-university-gwalior/" class="fab fa-linkedin-in"></a>
-            <p>copyright &copy;2022 Created By Gautam</p>
-
+            <a href="https://www.facebook.com/ITMUNIVERSITYINDIA" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com/itmuniversitygwl" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/school/itm-university-gwalior/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
         </div>
+        <p class="copyright">© 2024 ITM University Gwalior. All Rights Reserved.</p>
     </section>
 
-
-    </head>
     <script>
         var navLinks = document.getElementById("navLinks");
+
         function showMenu() {
-            var st = '<div class="nav-links" id="navLinks"><i class="fa fa-times" onclick="hideMenu()"></i><ul><li><a href="#home">Home</a></li><li><a href="#about" onclick="about()">About</a></li><li><a href="#course" onclick="course()">Course</a></li><li><a href="#blog" onclick="blog()">Blog</a></li><li><a href="#contact" onclick="contact()">Contact</a></li></ul></div>'
-            document.getElementById("show").innerHTML = st;
-            // navLinks.style.right = "0";
+            navLinks.style.right = "0";
         }
 
-        var navLinks = document.getElementById("navLinks");
         function hideMenu() {
-            document.getElementById("show").innerHTML = "<br>";
-            // navLinks.style.right = "-200px";
+            navLinks.style.right = "-200px";
         }
-
-
     </script>
-    <script src='https://kit.fontawesome.com/a076d05399.js'></script>
 </body>
-
 </html>

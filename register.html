@@ -1,311 +1,373 @@
 <!DOCTYPE html>
-<html lang="en" >
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Login/Registration</title>
-  <script src='https://kit.fontawesome.com/a076d05399.js'></script>
-  <style>*, *:before, *:after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Registration - ITM University</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    *, *:before, *:after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
   
-  body {
-    
-    font-family: "Open Sans", Helvetica, Arial, sans-serif;
-    background: #cccaca;
-  }
+    body {
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+      background: #f0f0f0;
+    }
   
-  input, button {
-    border: none;
-    outline: none;
-    background: none;
-    font-family: "Open Sans", Helvetica, Arial, sans-serif;
-  }
+    input, button {
+      border: none;
+      outline: none;
+      background: none;
+      font-family: inherit;
+    }
   
-  .tip {
-    font-size: 40px;
-    margin: 20px auto 20px;
-    text-align: center; 
-    font-family: "Open Sans", Helvetica, Arial, sans-serif;
-    /* color: #d23838; */
-  }
+    .tip {
+      font-size: 32px;
+      margin: 30px auto 20px;
+      text-align: center; 
+      color: #222;
+      font-weight: 600;
+    }
   
-  .cont {
-    overflow: hidden;
-    position: relative;
-    width: 900px;
-    height: 550px;
-    margin: 0 auto 100px;
-    background: #fff;
-  }
+    .cont {
+      overflow: hidden;
+      position: relative;
+      width: 900px;
+      max-width: 95%;
+      height: 550px;
+      margin: 0 auto 60px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    }
   
-  .form {
-    position: relative;
-    width: 640px;
-    height: 100%;
-    transition: transform 1.2s ease-in-out;
-    padding: 50px 30px 0;
-  }
+    .form {
+      position: relative;
+      width: 640px;
+      height: 100%;
+      transition: transform 1.2s ease-in-out;
+      padding: 50px 30px 0;
+    }
   
-  .sub-cont {
-    overflow: hidden;
-    position: absolute;
-    left: 640px;
-    top: 0;
-    width: 900px;
-    height: 100%;
-    padding-left: 260px;
-    /* background: #455de6; */
-    background: #fff;
-    transition: transform 1.2s ease-in-out;
-  }
-  .cont.s--signup .sub-cont {
-    transform: translate3d(-640px, 0, 0);
-  }
+    .sub-cont {
+      overflow: hidden;
+      position: absolute;
+      left: 640px;
+      top: 0;
+      width: 900px;
+      height: 100%;
+      padding-left: 260px;
+      background: #fff;
+      transition: transform 1.2s ease-in-out;
+    }
+    .cont.s--signup .sub-cont {
+      transform: translate3d(-640px, 0, 0);
+    }
   
-  button {
-    display: block;
-    margin: 0 auto;
-    width: 260px;
-    height: 36px;
-    background-color: rgb(246, 145, 145);
-    border-radius: 30px;
-    color: #000000;
-    font-size: 15px;
-    cursor: pointer;
-  } 
-button:hover{
-  background-color: #eddddd;
-}
+    button {
+      display: block;
+      margin: 0 auto;
+      width: 260px;
+      height: 40px;
+      background-color: #f44336;
+      border-radius: 30px;
+      color: #fff;
+      font-size: 15px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: 0.3s;
+    } 
+    button:hover {
+      background-color: #d32f2f;
+    }
   
-  .img {
-    overflow: hidden;
-    z-index: 2;
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 260px;
-    height: 100%;
-    padding-top: 360px;
-  }
-  .img:before {
-    content: "";
-    position: absolute;
-    right: 0;
-    top: 0;
-    width: 900px;
-    height: 100%;
-    background-image: url("college.jpeg");
-    background-size: cover;
-    transition: transform 1.2s ease-in-out;
-  }
-  .img:after {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.6);
-  }
-  .cont.s--signup .img:before {
-    transform: translate3d(640px, 0, 0);
-  }
-  .img__text {
-    z-index: 2;
-    position: absolute;
-    left: 0;
-    top: 50px;
-    width: 100%;
-    padding: 0 20px;
-    text-align: center;
-    color: #fff;
-    transition: transform 1.2s ease-in-out;
-  }
-  .img__text h2 {
-    margin-bottom: 10px;
-    font-weight: normal;
-  }
-  .img__text p {
-    font-size: 14px;
-    line-height: 1.5;
-  }
-  .cont.s--signup .img__text.m--up {
-    transform: translateX(520px);
-  }
-  .img__text.m--in {
-    transform: translateX(-520px);
-  }
-  .cont.s--signup .img__text.m--in {
-    transform: translateX(0);
-  }
-  .img__btn {
-    overflow: hidden;
-    z-index: 2;
-    position: relative;
-    width: 100px;
-    height: 36px;
-    margin: 0 auto;
-    background: transparent;
-    color: #fff;
-    text-transform: uppercase;
-    font-size: 15px;
-    cursor: pointer;
-  }
-  .img__btn:after {
-    content: "";
-    z-index: 2;
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    border: 2px solid #fff;
-    border-radius: 30px;
-  }
-  .img__btn span {
-    position: absolute;
-    left: 0;
-    top: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: 100%;
-    transition: transform 1.2s;
-  }
-  .img__btn span.m--in {
-    transform: translateY(-72px);
-  }
-  .cont.s--signup .img__btn span.m--in {
-    transform: translateY(0);
-  }
-  .cont.s--signup .img__btn span.m--up {
-    transform: translateY(72px);
-  }
+    .img {
+      overflow: hidden;
+      z-index: 2;
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 260px;
+      height: 100%;
+      padding-top: 360px;
+    }
+    .img:before {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 900px;
+      height: 100%;
+      background-image: url("college.jpeg");
+      background-size: cover;
+      transition: transform 1.2s ease-in-out;
+    }
+    .img:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+    }
+    .cont.s--signup .img:before {
+      transform: translate3d(640px, 0, 0);
+    }
+    .img__text {
+      z-index: 2;
+      position: absolute;
+      left: 0;
+      top: 50px;
+      width: 100%;
+      padding: 0 20px;
+      text-align: center;
+      color: #fff;
+      transition: transform 1.2s ease-in-out;
+    }
+    .img__text h2 {
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    .img__text p {
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .cont.s--signup .img__text.m--up {
+      transform: translateX(520px);
+    }
+    .img__text.m--in {
+      transform: translateX(-520px);
+    }
+    .cont.s--signup .img__text.m--in {
+      transform: translateX(0);
+    }
+    .img__btn {
+      overflow: hidden;
+      z-index: 2;
+      position: relative;
+      width: 100px;
+      height: 36px;
+      margin: 0 auto;
+      background: transparent;
+      color: #fff;
+      text-transform: uppercase;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .img__btn:after {
+      content: "";
+      z-index: 2;
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      border: 2px solid #fff;
+      border-radius: 30px;
+    }
+    .img__btn span {
+      position: absolute;
+      left: 0;
+      top: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+      transition: transform 1.2s;
+    }
+    .img__btn span.m--in {
+      transform: translateY(-72px);
+    }
+    .cont.s--signup .img__btn span.m--in {
+      transform: translateY(0);
+    }
+    .cont.s--signup .img__btn span.m--up {
+      transform: translateY(72px);
+    }
   
-  h2 {
-    width: 100%;
-    font-size: 26px;
-    text-align: center;
-  }
+    h2 {
+      width: 100%;
+      font-size: 26px;
+      text-align: center;
+      color: #222;
+    }
   
-  label {
-    display: block;
-    width: 260px;
-    margin: 25px auto 0;
-    text-align: center;
-  }
-  label span {
-    font-size: 12px;
-    color: #cfcfcf;
-    text-transform: uppercase;
-  }
+    label {
+      display: block;
+      width: 260px;
+      margin: 25px auto 0;
+      text-align: center;
+    }
+    label span {
+      font-size: 12px;
+      color: #999;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
   
-  input {
-    display: block;
-    width: 100%;
-    margin-top: 5px;
-    padding-bottom: 5px;
-    font-size: 16px;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.4);
-    text-align: center;
-  }
+    input {
+      display: block;
+      width: 100%;
+      margin-top: 5px;
+      padding-bottom: 8px;
+      font-size: 16px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+      text-align: center;
+      color: #333;
+    }
   
-  .forgot-pass {
-    margin-top: 15px;
-    text-align: center;
-    font-size: 12px;
-    color: #cfcfcf;
-  }
+    .forgot-pass {
+      margin-top: 15px;
+      text-align: center;
+      font-size: 13px;
+      color: #999;
+      cursor: pointer;
+    }
   
-  .submit {
-    margin-top: 40px;
-    margin-bottom: 20px; 
-    background-color: rgb(246, 145, 145);
-    text-transform: uppercase;
-  }
-  .fb-btn {
-    border: 2px solid #d3dae9;
-    color: #506caa;
-  }
-  .fb-btn span {
-    font-weight: bold;
-    /* color: #455a81; */
-    color: #000000;
-  }
+    .submit {
+      margin-top: 40px;
+      margin-bottom: 15px; 
+      background-color: #f44336;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .fb-btn {
+      border: 2px solid #ddd;
+      color: #555;
+      background: transparent;
+    }
+    .fb-btn:hover {
+      background: #f5f5f5;
+      color: #333;
+    }
+    .fb-btn span {
+      font-weight: 600;
+      color: #1877f2;
+    }
   
-  .sign-in {
-    transition-timing-function: ease-out;
-  }
-  .cont.s--signup .sign-in {
-    transition-timing-function: ease-in-out;
-    transition-duration: 1.2s;
-    transform: translate3d(640px, 0, 0);
-  }
+    .sign-in {
+      transition-timing-function: ease-out;
+    }
+    .cont.s--signup .sign-in {
+      transition-timing-function: ease-in-out;
+      transition-duration: 1.2s;
+      transform: translate3d(640px, 0, 0);
+    }
   
-  .sign-up {
-    transform: translate3d(-900px, 0, 0);
-  }
-  .cont.s--signup .sign-up {
-    transform: translate3d(0, 0, 0);
-  }
-  
-  .icon-link {
-    position: absolute;
-    left: 5px;
-    bottom: 5px;
-    width: 32px;
-  }
-  .icon-link img {
-    width: 100%;
-    vertical-align: top;
-  }
-  .icon-link--twitter {
-    left: auto;
-    right: 5px;
-  }
-  .footer {
-    width: 100%;
-    text-align: center;
-    padding: 30px 0;
-    margin-bottom: 25px;
-    margin-top: 30px;
-    font-weight: 600;
-    color:black;
-}
-  </style>
+    .sign-up {
+      transform: translate3d(-900px, 0, 0);
+    }
+    .cont.s--signup .sign-up {
+      transform: translate3d(0, 0, 0);
+    }
 
+    .back-link {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .back-link a {
+      color: #f44336;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .back-link a:hover {
+      text-decoration: underline;
+    }
+  
+    .footer {
+      width: 100%;
+      text-align: center;
+      padding: 30px 20px;
+      background: #1a1a2e;
+      color: #fff;
+    }
+    .footer h2 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .footer p {
+      color: #ccc;
+      font-size: 14px;
+    }
+    .icons {
+      margin: 15px 0;
+    }
+    .icons a {
+      color: #f44336;
+      margin: 0 12px;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    .icons a:hover {
+      color: #fff;
+    }
+
+    @media (max-width: 950px) {
+      .cont {
+        width: 100%;
+        height: auto;
+        min-height: 500px;
+      }
+      .form {
+        width: 100%;
+        padding: 30px 20px;
+      }
+      .sub-cont {
+        display: none;
+      }
+      .sign-up {
+        transform: none;
+        display: none;
+      }
+      .cont.s--signup .sign-in {
+        display: none;
+      }
+      .cont.s--signup .sign-up {
+        display: block;
+        transform: none;
+      }
+    }
+  </style>
 </head>
 <body>
 
-<p class="tip">Want to Join Us ?</p>
+<p class="tip">Want to Join ITM University?</p>
+<div class="back-link">
+  <a href="index.html"><i class="fa fa-arrow-left"></i> Back to Home</a>
+</div>
+
 <div class="cont">
   <form action="index.html">
   <div class="form sign-in">
     <h2>Welcome back,</h2>
     <label>
       <span>Email</span>
-      <input type="email" name="em"/>
+      <input type="email" name="em" required/>
     </label>
     <label>
       <span>Password</span>
-      <input type="password" name="Pw"/>
+      <input type="password" name="Pw" required/>
     </label>
     <p class="forgot-pass">Forgot password?</p>
-    <button type="lg" class="submit">Sign In</button>
-    <button type="button" class="fb-btn">Connect with <span>facebook</span></button>
-  </div></form>
+    <button type="submit" class="submit">Sign In</button>
+    <button type="button" class="fb-btn">Connect with <span>Facebook</span></button>
+  </div>
+  </form>
+
   <div class="sub-cont">
     <div class="img">
       <div class="img__text m--up">
         <h2>New here?</h2>
-        <p>Sign up and Save your Time!!</p>
+        <p>Sign up and start your journey with ITM University!</p>
       </div>
       <div class="img__text m--in">
         <h2>One of us?</h2>
-        <p>If you already has an account, just sign in. We've missed you!</p>
+        <p>If you already have an account, just sign in. We've missed you!</p>
       </div>
       <div class="img__btn">
         <span class="m--up">Sign Up</span>
@@ -313,45 +375,43 @@ button:hover{
       </div>
     </div>
     <form action="index.html">
-    <div class="form sign-up" >
-      <h2>Time to feel like home,</h2>
+    <div class="form sign-up">
+      <h2>Create Account</h2>
       <label>
         <span>Name</span>
-        <input name="Fn" type="text" />
+        <input name="Fn" type="text" required/>
       </label>
       <label>
         <span>Email</span>
-        <input name="em" type="email" />
+        <input name="em" type="email" required/>
       </label>
       <label>
         <span>Password</span>
-        <input name="pw" type="password" />
+        <input name="pw" type="password" required/>
       </label>
-      <button type="Submit" class="submit">Sign Up</button>
-      <button type="button" class="fb-btn">Join with <span>facebook</span></button>
+      <button type="submit" class="submit">Sign Up</button>
+      <button type="button" class="fb-btn">Join with <span>Facebook</span></button>
     </div>
     </form>
   </div>
 </div>
-<hr>
-    <section class="footer" id="about">
-        <h2>About Us</h2>
-        <p>Office Sithouli Rly.Station NH-75 <br>Jhansi Road Gwalior,Madhya Pradesh-474001</p>
-        <div class="icons">
-            <a href="https://www.facebook.com/ITMUNIVERSITYINDIA" class="fab fa-facebook"></a>
-            <a href="" class="fab fa-twitter"></a>
-            <a href="https://instagram.com/itmuniversitygwl?igshid=YmMyMTA2M2Y=" class="fab fa-instagram"></a>
-            <a href="https://www.linkedin.com/school/itm-university-gwalior/" class="fab fa-linkedin-in"></a>
-            <p>copyright &copy;2022 Created By Gautam</p>
 
-        </div>
-    </section>
+<section class="footer">
+  <h2>ITM University Gwalior</h2>
+  <p>Office: Sithouli Railway Station, NH-75<br>Jhansi Road, Gwalior, Madhya Pradesh – 474001</p>
+  <div class="icons">
+    <a href="https://www.facebook.com/ITMUNIVERSITYINDIA" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="https://instagram.com/itmuniversitygwl" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.linkedin.com/school/itm-university-gwalior/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+  <p style="margin-top:10px; color:#999; font-size:13px;">© 2024 ITM University Gwalior. All Rights Reserved.</p>
+</section>
 
-
-  <script>
-    document.querySelector('.img__btn').addEventListener('click', function() {
+<script>
+  document.querySelector('.img__btn').addEventListener('click', function() {
     document.querySelector('.cont').classList.toggle('s--signup');
   });
-  </script>
+</script>
 </body>
 </html>
