@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITM</title>
+    <link rel="stylesheet" href="g.css">
+
+
+<body>
+    <section class="header">
+        <a href=""><img src="college3.jpeg"></a>
+        <nav>
+            <a href=""><img src="back.avif"></a>
+            <p>Gautam Sahu</p>
+            <div id="show">
+                <div class="nav-links" id="navLinks">
+                    <div id="menu">
+                        <i class="fa fa-times" onclick="hideMenu()"></i>
+                        <!-- <div id="menu"> -->
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about" onclick="about()">About</a></li>
+                            <li><a href="#course" onclick="course()">Course</a></li>
+                            <li><a href="#blog" onclick="blog()">Blog</a></li>
+                            <li><a href="#contact" onclick="contact()">Contact</a></li>
+                            <li><a href="register.html" onclick="contact()">Join Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </section>
+    </head>
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu() {
+            var st = '<div class="nav-links" id="navLinks"><i class="fa fa-times" onclick="hideMenu()"></i><ul><li><a href="#home">Home</a></li><li><a href="#about" onclick="about()">About</a></li><li><a href="#course" onclick="course()">Course</a></li><li><a href="#blog" onclick="blog()">Blog</a></li><li><a href="#contact" onclick="contact()">Contact</a></li></ul></div>'
+            document.getElementById("show").innerHTML = st;
+            // navLinks.style.right = "0";
+        }
+
+        var navLinks = document.getElementById("navLinks");
+        function hideMenu() {
+            document.getElementById("show").innerHTML = "<br>";
+            // navLinks.style.right = "-200px";
+        }
+
+
+
+    </script>
+    <script src='https://kit.fontawesome.com/a076d05399.js'></script>
+</body>
+
+</html>

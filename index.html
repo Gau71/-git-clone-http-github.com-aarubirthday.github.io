@@ -1,153 +1,214 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Happy Birthday My Aaru! ❤️</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITM</title>
+    <link rel="stylesheet" href="new.css">
+    
 
-    body {
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #feada6 100%);
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      overflow: hidden;
-    }
-
-    .heart {
-      position: absolute;
-      bottom: -100px;
-      font-size: 24px;
-      color: rgba(255, 255, 255, 0.7);
-      animation: floatUp 8s linear infinite;
-      z-index: 1;
-      pointer-events: none;
-    }
-
-    @keyframes floatUp {
-      0%   { transform: translateY(0) rotate(0deg); opacity: 1; }
-      100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
-    }
-
-    .card {
-      position: relative;
-      width: 360px;
-      max-width: 90%;
-      background: rgba(255, 255, 255, 0.95);
-      border-radius: 20px;
-      padding: 30px;
-      text-align: center;
-      box-shadow: 0 15px 35px rgba(230, 80, 115, 0.3);
-      z-index: 10;
-    }
-
-    .card h1 {
-      font-size: 2rem;
-      color: #e63946;
-      margin-bottom: 10px;
-    }
-
-    .subtitle {
-      font-size: 1.1rem;
-      color: #ff4d6d;
-      font-weight: 600;
-      margin-bottom: 20px;
-    }
-
-    .message {
-      font-size: 0.95rem;
-      color: #4a4a4a;
-      line-height: 1.6;
-      margin-bottom: 25px;
-      display: none;
-    }
-
-    .btn {
-      background: linear-gradient(45deg, #ff4d6d, #ff758f);
-      color: white;
-      border: none;
-      padding: 12px 28px;
-      font-size: 1rem;
-      font-weight: bold;
-      border-radius: 50px;
-      cursor: pointer;
-      box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
-      text-decoration: none;
-      display: inline-block;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(255, 77, 109, 0.6);
-    }
-
-    .cake-icon {
-      font-size: 50px;
-      margin-bottom: 15px;
-      display: inline-block;
-      animation: bounce 2s infinite;
-    }
-
-    @keyframes bounce {
-      0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
-      40% { transform: translateY(-10px); }
-      60% { transform: translateY(-5px); }
-    }
-
-    #see-more {
-      display: none;
-      margin-top: 15px;
-    }
-  </style>
-</head>
 <body>
+    <section class="header">
+        <nav>
+            <a href=""><img src="WhatsApp Image 2022-06-25 at 1.25.46 PM.jpeg"></a> <p>Gautam Sahu</p>
+            <div id="show">
+                <div class="nav-links" id="navLinks">
+                    <div id="menu">
+                    <i class="fa fa-times" onclick="hideMenu()"></i>
+                   <!-- <div id="menu"> -->
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about" onclick="about()">About</a></li>
+                        <li><a href="#course" onclick="course()">Course</a></li>
+                        <li><a href="#blog" onclick="blog()">Blog</a></li>
+                        <li><a href="#contact" onclick="contact()">Contact</a></li>
+                        <li><a href="register.html" onclick="contact()">Join Us</a></li>
+                    </ul>
+                </div>
+                </div>
+            </div>
 
-  <div id="hearts-container"></div>
 
-  <div class="card">
-    <div class="cake-icon">🎂</div>
-    <h1>Happy Birthday!</h1>
-    <p class="subtitle">To My Favorite Person Aaru ❤️</p>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <div class="text-box">
+            <h1>ITM UNIVERSITY</h1>
+            <p> Think Big Think Beyond
 
-    <div class="message" id="secret-message">
-      <p>
-        On your special day, I just want to remind you how deeply loved and cherished you are.
-        Thank you for bringing so much brightness, warmth, and laughter into my life.
-      </p>
-    </div>
+            </p>
+            <a href="https://www.shiksha.com/university/itm-university-gwalior-36449/placement" class="hero-btn">Visit
+                Us
+                To Know More</a>
+        </div>
 
-    <!-- Main button -->
-    <button class="btn" id="reveal-btn" onclick="revealWish()">Open Your Surprise 💌</button>
+    </section>
+    <section class="course" id="course">
+        <h2>Courses We offer</h2>
+        <p>It offers various courses under various specialisations. The university offers various programs at the
+            undergraduate, postgraduate, and research levels. Below are the institutions of ITM University:</p>
+        <div class="row">
+            <div class="course-col">
+                <h4>Intermediate</h4>
+                <p>ITM University is a multidisciplinary private university [2] based in Gwalior, India. The subjects
+                    are offered in the field of sciences, engineering, management, fine arts, social sciences, arts, and
+                    nursing. It was established under the Act of State Legislature Madhya Pradesh and is notified in the
+                    Official Gazette (extraordinary) of the State Government.</p>
+            </div>
+            <div class="course-col">
+                <h4>Degree</h4>
+                <p>ITM University Gwalior you get an opportunity to link your studies to your career plan and personal
+                    goals by using combination of compulsory credits, optional credits, self-learning credits, MOOC,
+                    non-cgpa credits for curricular and extra-curricular activities. </p>
+            </div>
+            <div class="course-col">
+                <h4>Post Gradution</h4>
+                <p>ITM University offers various diploma and PG diploma courses in various disciplines. Admission to PG
+                    Diploma and diploma courses is granted on the basis of valid scores in ITM-NEST. More details
+                    related to ITM University admission to diploma and PG diploma are tabulated below:</p>
+            </div>
+        </div>
+    </section>
+    <section class="campus" id="blog">
+        <h2>Our Globle Campus</h2>
+        <p>Here our all campus.</p>
+        <div class="row">
+            <div class="campus-col">
+                <img src="college2.jpeg" height="200px">
+                <div class="layer">
+                    <h4>Turari</h4>
+                </div>
+            </div>
+            <div class="campus-col">
+                <img src="newton.jpeg">
+                <div class="layer">
+                    <h4>Sithouli</h4>
+                </div>
+            </div>
+            <div class="campus-col">
+                <img src="college.jpeg" height="200px">
+                <div class="layer">
+                    <h4>Global</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="facilities">
+        <h2>Our Facilities</h2>
+        <p>this university provide naad fecilities.</p>
+        <div class="row">
 
-    <!-- This appears after clicking -->
-    <div id="see-more">
-      <a class="btn" href="arti2.html">See More ✨</a>
-    </div>
-  </div>
+            <div class="facilities-col">
+    
+                <img src="libarry.jpeg">
 
-  <script>
-    // Floating hearts
-    function createHeart() {
-      const heart = document.createElement('div');
-      heart.className = 'heart';
-      heart.innerHTML = '❤️';
-      heart.style.left = Math.random() * 100 + 'vw';
-      heart.style.animationDuration = (Math.random() * 3 + 5) + 's';
-      heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
-      document.getElementById('hearts-container').appendChild(heart);
-      setTimeout(() => heart.remove(), 8000);
-    }
-    setInterval(createHeart, 400);
+                <h4>Library</h4>
+                    
+                    <p >Akshardham Central Library occupies a place of pride in ITM Gwalior and is an essential component of
+                    the Institute's outstanding research and education mission. It is the most lively place on the
+                    campus providing a conducive environment that enables
+                    learning and advancement of knowledge and promotes discovery</p>
+                    
+        
+            </div>
 
-    // Surprise button function
-    function revealWish() {
-      document.getElementById('secret-message').style.display = 'block';
-      document.getElementById('reveal-btn').style.display = 'none';
-      document.getElementById('see-more').style.display = 'block';
-    }
-  </script>
+            <div class="facilities-col">
+                <img src="sport.jpeg">
+
+                <h4>Playground</h4>
+                <p>ITM University is a multidisciplinary private university [2] based in Gwalior, India. The subjects
+                    are offered in the field of sciences, engineering, management, fine arts, social sciences, arts, and
+                    nursing. It was established under the Act of State Legislature Madhya Pradesh and is notified in the
+                    Official Gazette (extraordinary) of the State Government..</p>
+
+            </div>
+            <div class="facilities-col">
+                <img src="nad.jpeg">
+
+                <h4>Naad </h4>
+                <p>ITM University is a multidisciplinary private university [2] based in Gwalior, India. The subjects
+                    are offered in the field of sciences, engineering, management, fine arts, social sciences, arts, and
+                    nursing. It was established under the Act of State Legislature Madhya Pradesh and is notified in the
+                    Official Gazette (extraordinary) of the State Government..</p>
+
+            </div>
+        </div>
+    </section>
+    <h2>Need to talk to one of our academic advisors ?</h2><br>
+   <h1 align="center"><a href="register.html" class="hero-btn-1"> Connect</a></h1>
+
+    <section class="testimonials">
+        <h2>What Our Student Says</h2>
+        <p>Rating and reviews given by our students.</p>
+        <div class="row">
+            <div class="testimonials-col">
+                <img src="gaut.jpeg">
+                <div>
+                    <p>It is a awesome campus </p>
+                    <h4>Gautam sahu</h4>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+            </div>
+            <div class="testimonials-col">
+                <img src="uT9WKm.jpg">
+                <div>
+                    <p>ITM university is the best university in the india</p>
+                    <h4>Deepak gautam</h4>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+
+                    <i class="fab fa-star-half-o"></i>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="cta" id="contact">
+        <h1>Enroll for out Various online course<br>from anywhere </h1>
+        <a href="https://www.universitydunia.com/institute/1133-itm-university-iu/contact-details"
+            class="hero-btn">CONTACT US</a>
+    </section>
+    <hr>
+    <section class="footer" id="about">
+        <h2>About Us</h2>
+        <p>Office Sithouli Rly.Station NH-75 <br>Jhansi Road Gwalior,Madhya Pradesh-474001</p>
+        <div class="icons">
+            <a href="https://www.facebook.com/ITMUNIVERSITYINDIA" class="fab fa-facebook"></a>
+            <a href="" class="fab fa-twitter"></a>
+            <a href="https://instagram.com/itmuniversitygwl?igshid=YmMyMTA2M2Y=" class="fab fa-instagram"></a>
+            <a href="https://www.linkedin.com/school/itm-university-gwalior/" class="fab fa-linkedin-in"></a>
+            <p>copyright &copy;2022 Created By Gautam</p>
+
+        </div>
+    </section>
+
+
+    </head>
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu() {
+            var st = '<div class="nav-links" id="navLinks"><i class="fa fa-times" onclick="hideMenu()"></i><ul><li><a href="#home">Home</a></li><li><a href="#about" onclick="about()">About</a></li><li><a href="#course" onclick="course()">Course</a></li><li><a href="#blog" onclick="blog()">Blog</a></li><li><a href="#contact" onclick="contact()">Contact</a></li></ul></div>'
+            document.getElementById("show").innerHTML = st;
+            // navLinks.style.right = "0";
+        }
+
+        var navLinks = document.getElementById("navLinks");
+        function hideMenu() {
+            document.getElementById("show").innerHTML = "<br>";
+            // navLinks.style.right = "-200px";
+        }
+
+
+    </script>
+    <script src='https://kit.fontawesome.com/a076d05399.js'></script>
 </body>
+
 </html>
